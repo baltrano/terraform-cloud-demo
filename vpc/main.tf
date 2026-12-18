@@ -15,5 +15,6 @@ module "vpc" {
     Terraform   = "true"
     Environment = "dev"
     ManagedBy = "Devops"
+    TriggeredBy = "chain"
   }
 }
